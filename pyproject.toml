@@ -1,0 +1,26 @@
+[project]
+name = "aotearoa-basketball-insights"
+version = "0.1.0"
+description = "Basketball fan engagement, participation metric governance, and CFO financial reporting showcase for Basketball New Zealand."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
