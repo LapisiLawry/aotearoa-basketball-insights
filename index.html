@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aotearoa Basketball Insights | Independent Analytics Portfolio</title>
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-surface="dark">
+  <div class="app-shell">
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand">
+          <svg class="brand-emblem" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="2" fill="none" stroke="#3F3F46" stroke-width="1.2" />
+            <path d="M 8 38 L 8 24 A 12 12 0 0 1 32 24 L 32 38" fill="none" stroke="#D4D4D8" stroke-width="1.4" />
+            <circle cx="20" cy="24" r="4.5" fill="none" stroke="#7AB3E8" stroke-width="1.6" />
+            <line x1="1.5" y1="38.5" x2="38.5" y2="38.5" stroke="#D4D4D8" stroke-width="1.4" />
+          </svg>
+          <div class="brand-copy">
+            <h1>Aotearoa Basketball Insights</h1>
+            <p>Independent portfolio by Jasper Lawry · Built for Basketball NZ</p>
+          </div>
+        </div>
+
+        <nav class="tab-nav" aria-label="Primary Views">
+          <button class="tab-link is-active" data-tab="courtflow" type="button">
+            <span class="tab-idx">01</span>
+            <span>Courtflow</span>
+          </button>
+          <button class="tab-link" data-tab="governance" type="button">
+            <span class="tab-idx">02</span>
+            <span>One Number</span>
+          </button>
+          <button class="tab-link" data-tab="cfo" type="button">
+            <span class="tab-idx">03</span>
+            <span>Financials</span>
+          </button>
+          <button class="tab-link" data-tab="facilities" type="button">
+            <span class="tab-idx">04</span>
+            <span>Facilities</span>
+          </button>
+          <button class="tab-link" data-tab="watch" type="button">
+            <span class="tab-idx">05</span>
+            <span>Ones to Watch</span>
+          </button>
+        </nav>
+      </div>
+      <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main class="main-stage">
+      <section id="tab-courtflow" class="tab-panel is-active" aria-label="Courtflow Assist Network"></section>
+      <section id="tab-governance" class="tab-panel story-panel" aria-label="One Number Participation and Governance"></section>
+      <section id="tab-cfo" class="tab-panel story-panel" aria-label="Financial View and Levy"></section>
+      <section id="tab-facilities" class="tab-panel story-panel" aria-label="Grassroots and Facilities"></section>
+      <section id="tab-watch" class="tab-panel" aria-label="Ones to Watch Positional Spotlight"></section>
+    </main>
+
+    <footer class="editorial-footer">
+      <span>Independent portfolio by Jasper Lawry. Not affiliated with or endorsed by Basketball NZ. All BBNZ figures come from public annual reports and strategy docs.</span>
+      <span class="mono-hint">Keys 1-5 switch tabs · Esc goes back</span>
+    </footer>
+  </div>
+
+  <div id="dq-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="dq-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Pipeline Audit Proof</p>
+          <h2 id="dq-modal-title">Play-by-Play Assist &amp; Coordinate Reconciliation</h2>
+        </div>
+        <button id="dq-modal-close" class="close-btn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="dq-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
